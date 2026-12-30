@@ -1,7 +1,5 @@
 # Laboratorio 09 — JavaScript Moderno ES6+
 
-![Captura de la tarea](../resultado-tarea.png)
-
 ## Ejecución
 Abrir `Tarea/index.html` con Live Server. Los resultados se muestran en la página y en la consola del navegador.
 
@@ -15,3 +13,5 @@ Spread (`...`) expande elementos de arreglos u objetos. Rest (`...`) agrupa valo
 
 **c) Exportación nombrada y por defecto**  
 Una exportación nombrada se importa entre llaves y puede haber varias por módulo. La exportación por defecto es una por módulo y se importa sin llaves. Los módulos requieren un servidor HTTP por las reglas de seguridad del navegador; por eso se ejecutan con Live Server y no abriendo el HTML con doble clic.
+
+![Captura de la tarea](../resultado-tarea.png)git add .\Tarea\js\README.md
