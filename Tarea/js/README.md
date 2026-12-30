@@ -1,5 +1,7 @@
 # Laboratorio 09 — JavaScript Moderno ES6+
 
+![Captura de la tarea](../resultado-tarea.png)
+
 ## Ejecución
 Abrir `Tarea/index.html` con Live Server. Los resultados se muestran en la página y en la consola del navegador.
 
